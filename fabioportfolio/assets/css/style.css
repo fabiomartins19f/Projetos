@@ -1,0 +1,966 @@
+/* Estilos base */
+
+/* A paleta escura é o padrão. O bloco body.light redefine as mesmas variáveis. */
+:root {
+    color-scheme: dark;
+    --bg: #0b0b0b;
+    --surface: #111111;
+    --surface-raised: #181818;
+    --text: #f5f5f5;
+    --muted: #aaa;
+    --line: #333;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Orbitron", "Trebuchet MS", sans-serif;
+    line-height: 1.65;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button,
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 12px 20px;
+    border: 1px solid #555;
+    border-radius: 5px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+}
+
+button:hover,
+.btn:hover {
+    opacity: 0.75;
+}
+
+button:focus-visible,
+.btn:focus-visible,
+a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+main {
+    max-width: 1120px;
+    margin: auto;
+    padding: 0 24px;
+}
+
+section {
+    padding: 80px 0;
+    border-bottom: 1px solid var(--line);
+    scroll-margin-top: 90px;
+}
+
+footer {
+    padding: 30px 0;
+    color: #888;
+    font-size: 12px;
+}
+
+h1,
+h2,
+h3,
+p,
+.tag,
+.small,
+.eyebrow {
+    overflow-wrap: anywhere;
+}
+
+h1 {
+    margin: 25px 0;
+    font-size: clamp(48px, 9vw, 115px);
+    line-height: 0.94;
+    letter-spacing: -0.045em;
+}
+
+.name-accent {
+    color: #777;
+}
+
+h2 {
+    margin: 12px 0 28px;
+    font-size: clamp(30px, 5vw, 54px);
+    line-height: 1.1;
+    letter-spacing: -0.055em;
+}
+
+h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+p {
+    max-width: 760px;
+    color: var(--muted);
+}
+
+/* Preserva a ocultação do atributo hidden mesmo em elementos com display: grid ou flex. */
+[hidden] {
+    display: none !important;
+}
+
+/* Navegação e barra de progresso */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    gap: clamp(8px, 2vw, 24px);
+    padding: 8px clamp(12px, 3vw, 48px);
+    border-bottom: 1px solid var(--line);
+    background: #0b0b0bee;
+    backdrop-filter: blur(16px);
+}
+
+#nav-links {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(6px, 1.4vw, 24px);
+    min-width: 0;
+}
+
+#nav-links a {
+    padding: 10px 0;
+    color: #bbb;
+    font-size: clamp(11px, 1.15vw, 15px);
+    white-space: nowrap;
+    transition: color 0.2s;
+}
+
+#nav-links a:hover {
+    color: var(--text);
+}
+
+#menu-toggle {
+    display: none;
+}
+
+#theme {
+    flex: 0 0 40px;
+    width: 40px;
+    height: 44px;
+    min-width: 40px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+}
+
+#theme svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+#theme .moon,
+body.light #theme .sun {
+    display: none;
+}
+
+body.light #theme .moon {
+    display: block;
+}
+
+#progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    width: 0;
+    height: 2px;
+    background: var(--text);
+}
+
+/* Seção inicial */
+
+.hero {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 250px;
+    align-items: center;
+    gap: 36px;
+    min-height: 76vh;
+}
+
+.hero-copy {
+    grid-column: 1;
+    grid-row: 1;
+    min-width: 0;
+}
+
+.portrait {
+    grid-column: 2;
+    grid-row: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 250px;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border: 1px solid #555;
+    border-radius: 8px;
+    background: linear-gradient(145deg, #292929, #101010);
+}
+
+.portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(1);
+}
+
+.eyebrow {
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.lead {
+    max-width: 800px;
+    color: #ddd;
+    font-size: clamp(18px, 2.6vw, 27px);
+}
+
+.actions,
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.actions {
+    margin: 24px 0;
+}
+
+.filters {
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.primary {
+    border-color: var(--text);
+    background: var(--text);
+    color: var(--bg);
+}
+
+.dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-right: 10px;
+    border-radius: 50%;
+    background: var(--text);
+    animation: pulse 2s infinite;
+}
+
+/* Cartões e listas */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 14px;
+}
+
+.card {
+    min-width: 0;
+    padding: 26px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    background: var(--surface);
+    transition: transform 0.25s, border-color 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #aaa;
+}
+
+.card p {
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+.number {
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -3px;
+}
+
+.tag {
+    display: inline-block;
+    margin: 4px;
+    padding: 6px 12px;
+    border: 1px solid #414141;
+    border-radius: 30px;
+    color: #ccc;
+    font-size: 13px;
+}
+
+.small {
+    color: var(--muted);
+    font: 12px monospace;
+}
+
+.timeline {
+    margin-left: 8px;
+    padding-left: 28px;
+    border-left: 1px solid #555;
+}
+
+.entry {
+    position: relative;
+    min-width: 0;
+    margin-bottom: 36px;
+}
+
+.entry::before {
+    position: absolute;
+    top: 8px;
+    left: -34px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--text);
+    content: "";
+}
+
+.entry ul {
+    padding-left: 18px;
+    color: #bbb;
+}
+
+.filters button[aria-pressed="true"] {
+    background: var(--text);
+    color: var(--bg);
+}
+
+/* Experiência e competências */
+
+.career-feature {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 28px;
+    padding: clamp(24px, 5vw, 52px);
+    border: 1px solid #555;
+    background: linear-gradient(125deg, #181818, #0b0b0b);
+}
+
+.career-feature h3 {
+    margin: 14px 0;
+    font-size: clamp(28px, 5vw, 58px);
+    line-height: 1.05;
+    letter-spacing: -0.055em;
+}
+
+.career-feature p {
+    margin: 0;
+}
+
+.career-stat {
+    display: grid;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.career-stat strong {
+    font-size: clamp(50px, 8vw, 100px);
+    line-height: 1;
+    letter-spacing: -0.08em;
+}
+
+.career-stat span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.career-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin: 36px 0 52px;
+}
+
+.career-steps article {
+    padding-top: 18px;
+    border-top: 2px solid currentColor;
+    transition: transform 0.25s;
+}
+
+.career-steps article:hover {
+    transform: translateY(-4px);
+}
+
+.career-year {
+    font-size: clamp(30px, 4vw, 48px);
+    font-weight: 700;
+    letter-spacing: -0.06em;
+}
+
+.career-steps p,
+.assignment p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.assignment-title {
+    margin-bottom: 16px;
+    font-size: clamp(24px, 3vw, 34px);
+}
+
+.assignment-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 32px;
+}
+
+.assignment {
+    display: flex;
+    gap: 16px;
+    padding: 24px 0;
+    border-top: 1px solid #555;
+}
+
+.assignment h3 {
+    font-size: 18px;
+}
+
+.assignment .small {
+    padding-top: 4px;
+    white-space: nowrap;
+}
+
+.career-footer {
+    padding-top: 18px;
+    border-top: 1px solid #555;
+    font-size: 13px;
+}
+
+.career-history {
+    margin: 24px 0;
+    padding-left: 18px;
+    border-left: 1px solid currentColor;
+}
+
+.career-history h3 {
+    margin-top: 16px;
+}
+
+.skill-card[hidden] {
+    display: none !important;
+}
+
+.skill-card svg {
+    margin-bottom: 12px;
+}
+
+.skill-text {
+    margin-top: 18px;
+    padding-top: 12px;
+    border-top: 1px solid #444;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.section-title {
+    margin-top: 2rem;
+}
+
+/* Atividade no GitHub */
+
+.gh-panel {
+    padding: clamp(16px, 3vw, 32px);
+    border: 1px solid currentColor;
+    border-radius: 12px;
+}
+
+.gh-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 28px;
+}
+
+.gh-metrics strong {
+    display: block;
+    font-size: clamp(28px, 5vw, 48px);
+    line-height: 1.2;
+}
+
+.gh-metrics span,
+.gh-note {
+    font-size: 0.85rem;
+    opacity: 0.75;
+}
+
+.gh-calendar {
+    overflow-x: auto;
+    margin: 16px 0;
+}
+
+.gh-calendar img {
+    display: block;
+    width: 100%;
+    min-width: 580px;
+    height: auto;
+}
+
+/* Cada coluna representa uma semana e cada linha, um dia da semana. */
+.gh-grid {
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-rows: repeat(7, 13px);
+    grid-auto-columns: 13px;
+    gap: 4px;
+    width: max-content;
+    padding: 3px;
+}
+
+.gh-day {
+    border: 1px solid currentColor;
+    border-radius: 2px;
+    background: currentColor;
+    opacity: 0.09;
+}
+
+/* A grade e a legenda compartilham a escala de opacidade de data-level="0" a "4". */
+.gh-day[data-level="1"] {
+    opacity: 0.25;
+}
+
+.gh-day[data-level="2"] {
+    opacity: 0.45;
+}
+
+.gh-day[data-level="3"] {
+    opacity: 0.7;
+}
+
+.gh-day[data-level="4"] {
+    opacity: 1;
+}
+
+.gh-day:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+.gh-legend {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 5px;
+    font-size: 0.8rem;
+}
+
+.gh-legend .gh-day {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+}
+
+/* Animação de entrada */
+
+.reveal {
+    animation: appear 0.8s both;
+}
+
+/* main.js adiciona .js ao HTML e .shown a cada seção quando ela entra na área visível. */
+.js .reveal:not(.shown) {
+    opacity: 0;
+    transform: translateY(24px);
+    animation: none;
+}
+
+.js .reveal.shown {
+    animation: appear 0.7s both;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    50% {
+        opacity: 0.35;
+    }
+}
+
+/* Tema claro */
+
+body.light {
+    --bg: #fafafa;
+    --surface: #ffffff;
+    --muted: #555;
+    --line: #ddd;
+    color-scheme: light;
+    background: var(--bg);
+    color: #111;
+}
+
+body.light nav {
+    background: #fafafaee;
+}
+
+body.light p,
+body.light .lead,
+body.light .small,
+body.light .eyebrow,
+body.light .tag,
+body.light nav a,
+body.light .entry ul,
+body.light .career-stat span,
+body.light .skill-text {
+    color: #555;
+}
+
+body.light .card {
+    background: #fff;
+    border-color: #ccc;
+}
+
+body.light .primary,
+body.light .filters button[aria-pressed="true"] {
+    border-color: #111;
+    background: #111;
+    color: #fff;
+}
+
+body.light .career-feature {
+    border-color: #ccc;
+    background: linear-gradient(125deg, #fff, #eee);
+}
+
+body.light .skill-text,
+body.light .assignment,
+body.light .career-footer {
+    border-color: #ccc;
+}
+
+body.light #progress,
+body.light .entry::before,
+body.light .dot {
+    background: #111;
+}
+
+/* Responsividade, movimento reduzido e impressão */
+
+/* Em telas menores, o botão de menu passa a controlar a exibição dos links. */
+@media (max-width: 900px) {
+    nav {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 10px 16px;
+    }
+
+    #menu-toggle {
+        display: inline-flex;
+        border: 0;
+        background: none;
+        padding: 8px 0;
+    }
+
+    #theme {
+        margin-left: auto;
+    }
+
+    #nav-links {
+        display: none;
+        order: 3;
+        flex: 0 0 100%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 4px 12px;
+        max-height: 60vh;
+        overflow: auto;
+    }
+
+    /* O botão do menu alterna .open na navegação para mostrar ou ocultar os links. */
+    nav.open #nav-links {
+        display: grid;
+    }
+
+    #nav-links a {
+        padding: 10px 8px;
+        font-size: 14px;
+        white-space: normal;
+    }
+
+    main {
+        padding: 0 20px;
+    }
+
+    section {
+        padding: 48px 0;
+        scroll-margin-top: 78px;
+    }
+
+    .hero {
+        grid-template-columns: minmax(0, 1fr) 180px;
+        gap: 24px;
+        min-height: 0;
+        padding: 48px 0;
+    }
+
+    h1 {
+        font-size: clamp(42px, 8vw, 76px);
+    }
+}
+
+/* Em telas estreitas, a abertura coloca a foto acima do texto. */
+@media (max-width: 740px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .hero-copy {
+        grid-row: 2;
+    }
+
+    .portrait {
+        grid-column: 1;
+        grid-row: 1;
+        width: 145px;
+    }
+}
+
+/* No celular, cartões e botões se empilham para aproveitar a largura disponível. */
+@media (max-width: 650px) {
+    main {
+        padding: 0 16px;
+    }
+
+    section {
+        padding: 50px 0;
+    }
+
+    .hero {
+        padding: 48px 0;
+    }
+
+    h1 {
+        margin: 18px 0;
+        font-size: clamp(38px, 10vw, 60px);
+    }
+
+    h2 {
+        font-size: clamp(28px, 7vw, 40px);
+    }
+
+    .lead {
+        font-size: 18px;
+    }
+
+    .actions {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .actions .btn,
+    .actions button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .timeline {
+        padding-left: 20px;
+    }
+
+    .entry::before {
+        left: -26px;
+    }
+
+    .filters button {
+        flex: 1 1 auto;
+        padding: 10px 12px;
+    }
+
+    .eyebrow {
+        letter-spacing: 1.5px;
+    }
+
+    .number {
+        font-size: 40px;
+    }
+
+    .career-feature {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .career-stat {
+        text-align: left;
+    }
+
+    .career-steps,
+    .assignment-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .career-steps {
+        gap: 20px;
+    }
+
+    .assignment {
+        padding: 18px 0;
+    }
+
+    .gh-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+}
+
+/* Respeita a preferência do sistema por movimento reduzido. */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .js .reveal:not(.shown) {
+        opacity: 1;
+        transform: none;
+    }
+
+    .career-steps article:hover,
+    .card:hover,
+    .skill-card:hover {
+        transform: none;
+    }
+}
+
+/* Na impressão, simplifica as cores e oculta os controles de navegação. */
+@media print {
+    nav,
+    #progress,
+    .actions,
+    .filters,
+    footer button {
+        display: none;
+    }
+
+    body,
+    body.light {
+        background: #fff;
+        color: #000;
+    }
+
+    p,
+    .lead,
+    .entry ul,
+    .small,
+    .eyebrow,
+    .tag {
+        color: #333 !important;
+    }
+
+    section {
+        padding: 18px 0;
+        break-inside: avoid;
+    }
+
+    .hero {
+        display: block;
+        min-height: 0;
+    }
+
+    .portrait {
+        display: none;
+    }
+
+    h1 {
+        font-size: 45px;
+    }
+
+    .card {
+        background: #fff !important;
+        border-color: #ccc;
+        break-inside: avoid;
+    }
+
+    .grid,
+    .career-steps,
+    .assignment-grid {
+        display: block;
+    }
+
+    .career-feature {
+        background: #fff !important;
+    }
+
+    .assignment {
+        break-inside: avoid;
+    }
+
+    .js .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        animation: none !important;
+    }
+}

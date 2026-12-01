@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <!-- Metadados da página, fonte externa e conexão com a folha de estilos. -->
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1" name="viewport">
+        <meta
+            content="Portfólio profissional de Fabio Romulo Martins Modesto — TI, desenvolvimento, infraestrutura e Direito."
+            name="description"
+        >
+        <meta name="theme-color" content="#0b0b0b">
+        <title>Fabio Martins &mdash; Portf&oacute;lio</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&amp;display=swap"
+        >
+        <link href="assets/css/style.css" rel="stylesheet">
+    </head>
+    <body>
+        <!-- O JavaScript ajusta a largura desta barra conforme a rolagem. -->
+        <div id="progress"></div>
+
+        <!-- Cada href="#…" aponta para o id de uma seção. aria-controls liga o botão do menu a nav-links. -->
+        <nav aria-label="Navega&ccedil;&atilde;o principal">
+            <button aria-controls="nav-links" aria-expanded="false" id="menu-toggle">☰ Menu</button>
+            <div id="nav-links">
+                <a href="#inicio">In&iacute;cio</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#experiencia">Experi&ecirc;ncia</a>
+                <a href="#competencias">Compet&ecirc;ncias</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#formacao">Forma&ccedil;&atilde;o</a>
+                <a href="#certificados">Licen&ccedil;as e certificados</a>
+                <a href="#github">GitHub</a>
+                <a href="#contato">Contato</a>
+            </div>
+            <button aria-label="Alternar tema" aria-pressed="false" id="theme">
+                <svg aria-hidden="true" class="sun" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <path
+                        d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+                    ></path>
+                </svg>
+                <svg aria-hidden="true" class="moon" viewBox="0 0 24 24">
+                    <path d="M20.5 15A9 9 0 0 1 9 3.5 9 9 0 1 0 20.5 15Z"></path>
+                </svg>
+            </button>
+        </nav>
+
+        <main>
+            <!-- Abertura com retrato, apresentação e atalhos para projetos e contato. -->
+            <section class="hero" id="inicio">
+                <div class="portrait">
+                    <img
+                        src="assets/img/foto-profissional.jpg"
+                        alt="Retrato profissional de Fabio Martins"
+                        width="750"
+                        height="937"
+                        fetchpriority="high"
+                    >
+                </div>
+                <div class="hero-copy">
+                    <div class="eyebrow">Rio de Janeiro &middot; Brasil</div>
+                    <h1>
+                        Fabio
+                        <br>
+                        Martins
+                        <span class="name-accent">.</span>
+                    </h1>
+                    <div class="eyebrow">Fabio Romulo Martins Modesto</div>
+                    <p class="lead">
+                        Tecnologia, desenvolvimento de sistemas e infraestrutura. Uma trajet&oacute;ria de
+                        disciplina, lideran&ccedil;a e resolu&ccedil;&atilde;o de problemas, conectada
+                        &agrave; forma&ccedil;&atilde;o jur&iacute;dica.
+                    </p>
+                    <div class="actions">
+                        <a class="btn primary" href="#projetos">Explorar portf&oacute;lio &nearrow;</a>
+                        <a class="btn" href="#contato">Entre em contato</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Resumo do perfil e dos principais dados da trajetória profissional. -->
+            <section class="reveal" id="sobre">
+                <div class="eyebrow">01 / Perfil</div>
+                <h2>Tecnologia com prop&oacute;sito.</h2>
+                <p>
+                    Profissional de Tecnologia da Informa&ccedil;&atilde;o com mais de sete anos de
+                    experi&ecirc;ncia no Ex&eacute;rcito Brasileiro, construindo uma trajet&oacute;ria marcada
+                    pela evolu&ccedil;&atilde;o profissional, lideran&ccedil;a e desenvolvimento de
+                    solu&ccedil;&otilde;es tecnol&oacute;gicas.
+                </p>
+                <p>
+                    Possuo experi&ecirc;ncia no desenvolvimento de sistemas, aplica&ccedil;&otilde;es web e
+                    portais institucionais, administra&ccedil;&atilde;o e virtualiza&ccedil;&atilde;o de
+                    servidores Linux, infraestrutura de redes, suporte t&eacute;cnico e sistemas de
+                    videomonitoramento (CFTV).
+                </p>
+                <p>
+                    Minha atua&ccedil;&atilde;o tamb&eacute;m abrange a coordena&ccedil;&atilde;o de equipes
+                    t&eacute;cnicas, gest&atilde;o de incidentes, automa&ccedil;&atilde;o de rotinas e
+                    implementa&ccedil;&atilde;o de solu&ccedil;&otilde;es voltadas &agrave; efici&ecirc;ncia
+                    operacional.
+                </p>
+                <p>
+                    Com forma&ccedil;&atilde;o acad&ecirc;mica em Direito, re&uacute;no conhecimentos
+                    tecnol&oacute;gicos e jur&iacute;dicos que complementam minha capacidade anal&iacute;tica,
+                    vis&atilde;o estrat&eacute;gica, interpreta&ccedil;&atilde;o de normas e
+                    compreens&atilde;o de processos organizacionais.
+                </p>
+                <p>
+                    Tenho como diferenciais a disciplina, o comprometimento, a adaptabilidade, a capacidade de
+                    lideran&ccedil;a e a resolu&ccedil;&atilde;o de problemas complexos, com foco na
+                    inova&ccedil;&atilde;o, na melhoria cont&iacute;nua e na excel&ecirc;ncia profissional.
+                </p>
+                <div class="grid">
+                    <div class="card">
+                        <div class="number">7+</div>
+                        anos de experi&ecirc;ncia em TI
+                    </div>
+                    <div class="card">
+                        <div class="number">02</div>
+                        &aacute;reas de forma&ccedil;&atilde;o: TI e Direito
+                    </div>
+                    <div class="card">
+                        <div class="number">2019</div>
+                        in&iacute;cio da atua&ccedil;&atilde;o profissional no Ex&eacute;rcito
+                    </div>
+                </div>
+            </section>
+
+            <!-- Destaque da função atual, seguido dos marcos da carreira e das atribuições. -->
+            <section class="reveal" id="experiencia">
+                <div class="eyebrow">02 / Trajet&oacute;ria</div>
+                <h2>Experi&ecirc;ncia profissional.</h2>
+                <div class="career-feature">
+                    <div>
+                        <div class="eyebrow">MAR&Ccedil;O 2019 &mdash; ATUALMENTE</div>
+                        <h3>Ex&eacute;rcito Brasileiro</h3>
+                        <p>Cabo &middot; Tecnologia da Informa&ccedil;&atilde;o</p>
+                    </div>
+                    <div class="career-stat">
+                        <strong>7+</strong>
+                        <span>anos de experi&ecirc;ncia</span>
+                    </div>
+                </div>
+                <div class="career-steps">
+                    <article>
+                        <div class="career-year">2019</div>
+                        <h3>O in&iacute;cio da trajet&oacute;ria</h3>
+                        <p>
+                            Durante o servi&ccedil;o militar obrigat&oacute;rio, fui convidado a integrar a
+                            equipe de inform&aacute;tica, iniciando minha atua&ccedil;&atilde;o profissional
+                            em tecnologia.
+                        </p>
+                    </article>
+                    <article>
+                        <div class="career-year">2022</div>
+                        <h3>Forma&ccedil;&atilde;o e promo&ccedil;&atilde;o</h3>
+                        <p>
+                            Realizei o Curso de Forma&ccedil;&atilde;o de Cabos (CFC), sendo promovido em
+                            dezembro do mesmo ano.
+                        </p>
+                    </article>
+                    <article>
+                        <div class="career-year">Atual</div>
+                        <h3>Experi&ecirc;ncia e lideran&ccedil;a</h3>
+                        <p>
+                            Atua&ccedil;&atilde;o t&eacute;cnica e coordena&ccedil;&atilde;o de equipes, com
+                            foco na continuidade dos servi&ccedil;os e na resolu&ccedil;&atilde;o de
+                            problemas.
+                        </p>
+                    </article>
+                </div>
+                <h3 class="assignment-title">Minhas atribui&ccedil;&otilde;es no Ex&eacute;rcito</h3>
+                <div class="assignment-grid">
+                    <article class="assignment">
+                        <span class="small">01 /</span>
+                        <div>
+                            <h3>Desenvolvimento de sistemas</h3>
+                            <p>
+                                Cria&ccedil;&atilde;o, implanta&ccedil;&atilde;o e manuten&ccedil;&atilde;o de
+                                sistemas, sites, aplicativos e intranets. Desenvolvimento com PHP, Java,
+                                JavaScript, HTML, CSS e MySQL.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="assignment">
+                        <span class="small">02 /</span>
+                        <div>
+                            <h3>Servidores e infraestrutura</h3>
+                            <p>
+                                Administra&ccedil;&atilde;o, configura&ccedil;&atilde;o,
+                                manuten&ccedil;&atilde;o e virtualiza&ccedil;&atilde;o de servidores Linux;
+                                acompanhamento da disponibilidade dos servi&ccedil;os.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="assignment">
+                        <span class="small">03 /</span>
+                        <div>
+                            <h3>Redes de computadores</h3>
+                            <p>
+                                Configura&ccedil;&atilde;o de servi&ccedil;os de rede, TCP/IP, DNS,
+                                diagn&oacute;stico de falhas e manuten&ccedil;&atilde;o da conectividade.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="assignment">
+                        <span class="small">04 /</span>
+                        <div>
+                            <h3>Seguran&ccedil;a e CFTV</h3>
+                            <p>
+                                Instala&ccedil;&atilde;o e manuten&ccedil;&atilde;o de c&acirc;meras,
+                                mecanismos de prote&ccedil;&atilde;o de servi&ccedil;os e controle de acesso.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="assignment">
+                        <span class="small">05 /</span>
+                        <div>
+                            <h3>Suporte t&eacute;cnico</h3>
+                            <p>
+                                Atendimento aos usu&aacute;rios, instala&ccedil;&atilde;o de software e
+                                sistemas operacionais, manuten&ccedil;&atilde;o preventiva e corretiva de
+                                hardware.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="assignment">
+                        <span class="small">06 /</span>
+                        <div>
+                            <h3>Lideran&ccedil;a e gest&atilde;o de TI</h3>
+                            <p>
+                                Coordena&ccedil;&atilde;o de equipes, distribui&ccedil;&atilde;o de tarefas,
+                                acompanhamento de atividades, planejamento t&eacute;cnico e gest&atilde;o de
+                                incidentes.
+                            </p>
+                        </div>
+                    </article>
+                    <article class="assignment">
+                        <span class="small">07 /</span>
+                        <div>
+                            <h3>Automa&ccedil;&atilde;o institucional</h3>
+                            <p>
+                                Desenvolvimento de ferramentas internas para automatizar rotinas
+                                administrativas e melhorar a efici&ecirc;ncia operacional.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+                <p class="career-footer">
+                    Lideran&ccedil;a / Disciplina / Planejamento / Responsabilidade / Resolu&ccedil;&atilde;o
+                    de problemas
+                </p>
+            </section>
+
+            <!-- Para adicionar uma competência, use em data-skill o mesmo valor do botão da categoria. -->
+            <section class="reveal" id="competencias">
+                <div class="eyebrow">03 / Especialidades</div>
+                <h2>Compet&ecirc;ncias t&eacute;cnicas.</h2>
+                <div aria-label="Filtrar compet&ecirc;ncias" class="filters">
+                    <button aria-pressed="true" data-skill-filter="all">Todas</button>
+                    <button aria-pressed="false" data-skill-filter="dev">Desenvolvimento</button>
+                    <button aria-pressed="false" data-skill-filter="infra">Infraestrutura e suporte</button>
+                    <button aria-pressed="false" data-skill-filter="gestao">Gest&atilde;o e Direito</button>
+                </div>
+                <div class="grid">
+                    <article class="card skill-card" data-skill="dev">
+                        <svg
+                            aria-hidden="true"
+                            fill="none"
+                            height="28"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                            viewBox="0 0 24 24"
+                            width="28"
+                        >
+                            <path d="M8 6 2 12l6 6m8-12 6 6-6 6M14 4l-4 16"></path>
+                        </svg>
+                        <h3>Desenvolvimento de software</h3>
+                        <p>
+                            Desenvolvimento e manuten&ccedil;&atilde;o de sistemas web, sites, aplicativos e
+                            portais.
+                        </p>
+                        <div class="skill-text">PHP / Java / JavaScript / HTML5 / CSS3 / MySQL / Joomla</div>
+                    </article>
+                    <article class="card skill-card" data-skill="infra">
+                        <svg
+                            aria-hidden="true"
+                            fill="none"
+                            height="28"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                            viewBox="0 0 24 24"
+                            width="28"
+                        >
+                            <path d="M3 4h18v7H3zM3 13h18v7H3zM6 7h1m-1 9h1"></path>
+                        </svg>
+                        <h3>Infraestrutura e servidores</h3>
+                        <p>
+                            Instala&ccedil;&atilde;o, configura&ccedil;&atilde;o e administra&ccedil;&atilde;o
+                            de servidores e servi&ccedil;os.
+                        </p>
+                        <div class="skill-text">
+                            Linux / Debian / Ubuntu / Virtualiza&ccedil;&atilde;o Linux
+                        </div>
+                    </article>
+                    <article class="card skill-card" data-skill="infra">
+                        <svg
+                            aria-hidden="true"
+                            fill="none"
+                            height="28"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                            viewBox="0 0 24 24"
+                            width="28"
+                        >
+                            <path d="M9 3h6v5H9zM2 16h6v5H2zM16 16h6v5h-6zM12 8v4M5 16v-4h14v4"></path>
+                        </svg>
+                        <h3>Redes de computadores</h3>
+                        <p>
+                            Configura&ccedil;&atilde;o de servi&ccedil;os de rede e diagn&oacute;stico de
+                            falhas de comunica&ccedil;&atilde;o.
+                        </p>
+                        <div class="skill-text">TCP/IP / DNS / Conectividade</div>
+                    </article>
+                    <article class="card skill-card" data-skill="infra">
+                        <svg
+                            aria-hidden="true"
+                            fill="none"
+                            height="28"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                            viewBox="0 0 24 24"
+                            width="28"
+                        >
+                            <path d="M12 2l9 4v6c0 5-9 10-9 10S3 17 3 12V6zM8 12l3 3 5-6"></path>
+                        </svg>
+                        <h3>Seguran&ccedil;a da informa&ccedil;&atilde;o</h3>
+                        <p>
+                            Prote&ccedil;&atilde;o b&aacute;sica de servi&ccedil;os Linux e controle de acesso
+                            a sistemas internos.
+                        </p>
+                        <div class="skill-text">Fail2ban / Controle de acesso</div>
+                    </article>
+                    <article class="card skill-card" data-skill="infra">
+                        <svg
+                            aria-hidden="true"
+                            fill="none"
+                            height="28"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                            viewBox="0 0 24 24"
+                            width="28"
+                        >
+                            <path d="M3 6h13v12H3zM16 10l5-3v10l-5-3"></path>
+                        </svg>
+                        <h3>Seguran&ccedil;a eletr&ocirc;nica</h3>
+                        <p>
+                            Instala&ccedil;&atilde;o, manuten&ccedil;&atilde;o e diagn&oacute;stico de
+                            c&acirc;meras de seguran&ccedil;a.
+                        </p>
+                        <div class="skill-text">CFTV / Videomonitoramento</div>
+                    </article>
+                    <article class="card skill-card" data-skill="infra">
+                        <svg
+                            aria-hidden="true"
+                            fill="none"
+                            height="28"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                            viewBox="0 0 24 24"
+                            width="28"
+                        >
+                            <path d="M2 3h20v14H2zM12 17v4M7 21h10"></path>
+                        </svg>
+                        <h3>Suporte t&eacute;cnico</h3>
+                        <p>
+                            Atendimento a usu&aacute;rios, manuten&ccedil;&atilde;o preventiva e corretiva e
+                            resolu&ccedil;&atilde;o de incidentes.
+                        </p>
+                        <div class="skill-text">Hardware / Software / Sistemas operacionais</div>
+                    </article>
+                    <article class="card skill-card" data-skill="dev">
+                        <svg
+                            aria-hidden="true"
+                            fill="none"
+                            height="28"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                            viewBox="0 0 24 24"
+                            width="28"
+                        >
+                            <path d="M3 3h7v6H3zM14 15h7v6h-7zM6 9v9h8"></path>
+                        </svg>
+                        <h3>Automa&ccedil;&atilde;o de rotinas</h3>
+                        <p>Cria&ccedil;&atilde;o de ferramentas para automatizar rotinas administrativas.</p>
+                        <div class="skill-text">Sistemas internos / Processos administrativos</div>
+                    </article>
+                    <article class="card skill-card" data-skill="gestao">
+                        <svg
+                            aria-hidden="true"
+                            fill="none"
+                            height="28"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                            viewBox="0 0 24 24"
+                            width="28"
+                        >
+                            <path
+                                d="M9 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8M2 21v-3a7 7 0 0 1 14 0v3M17 4a4 4 0 0 1 0 7m1 3a5 5 0 0 1 4 5v2"
+                            ></path>
+                        </svg>
+                        <h3>Lideran&ccedil;a e gest&atilde;o de TI</h3>
+                        <p>
+                            Distribui&ccedil;&atilde;o de tarefas e acompanhamento de demandas
+                            t&eacute;cnicas.
+                        </p>
+                        <div class="skill-text">Coordena&ccedil;&atilde;o / Gest&atilde;o de incidentes</div>
+                    </article>
+                    <article class="card skill-card" data-skill="gestao">
+                        <svg
+                            aria-hidden="true"
+                            fill="none"
+                            height="28"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                            viewBox="0 0 24 24"
+                            width="28"
+                        >
+                            <path d="M4 2h11l5 5v15H4zM14 2v6h6M8 13h8M8 17h8"></path>
+                        </svg>
+                        <h3>Ferramentas corporativas</h3>
+                        <p>Produtividade e administra&ccedil;&atilde;o de ambientes tecnol&oacute;gicos.</p>
+                        <div class="skill-text">Microsoft Office / OnlyOffice / Cockpit</div>
+                    </article>
+                    <article class="card skill-card" data-skill="gestao">
+                        <svg
+                            aria-hidden="true"
+                            fill="none"
+                            height="28"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                            viewBox="0 0 24 24"
+                            width="28"
+                        >
+                            <path d="M12 3v18M5 21h14M3 7h18M6 7l-4 8h8zM18 7l-4 8h8z"></path>
+                        </svg>
+                        <h3>Conhecimentos jur&iacute;dicos</h3>
+                        <p>
+                            An&aacute;lise documental e conhecimentos adquiridos na forma&ccedil;&atilde;o em
+                            Direito.
+                        </p>
+                        <div class="skill-text">
+                            Pesquisa jur&iacute;dica / Interpreta&ccedil;&atilde;o de normas
+                        </div>
+                    </article>
+                    <article class="card skill-card" data-skill="infra">
+                        <svg
+                            aria-hidden="true"
+                            fill="none"
+                            height="28"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                            viewBox="0 0 24 24"
+                            width="28"
+                        >
+                            <path d="M9 3h6v5H9zM2 16h6v5H2zM16 16h6v5h-6zM12 8v4M5 16v-4h14v4"></path>
+                        </svg>
+                        <h3>Interesses t&eacute;cnicos</h3>
+                        <p>Interesse em cabeamento estruturado e infraestrutura de conectividade.</p>
+                        <div class="skill-text">Cat5e/Cat6 / RJ45 / Switches / VLAN</div>
+                    </article>
+                </div>
+                <h3 class="section-title">Diferenciais profissionais</h3>
+                <p>
+                    Experi&ecirc;ncia institucional, lideran&ccedil;a de equipes, forma&ccedil;&atilde;o
+                    multidisciplinar em TI e Direito, disciplina e resolu&ccedil;&atilde;o de problemas.
+                </p>
+            </section>
+
+            <!-- Para adicionar um projeto, use em data-kind o mesmo valor de data-filter da categoria. -->
+            <section class="reveal" id="projetos">
+                <div class="eyebrow">04 / Portf&oacute;lio</div>
+                <h2>Projetos e iniciativas.</h2>
+                <div class="filters">
+                    <button aria-pressed="true" data-filter="all">Todos</button>
+                    <button aria-pressed="false" data-filter="web">Sistemas web</button>
+                    <button aria-pressed="false" data-filter="infra">Infraestrutura</button>
+                </div>
+                <div class="grid" id="projectGrid">
+                    <article class="card" data-kind="web">
+                        <div class="small">01 / EXPERI&Ecirc;NCIA PROFISSIONAL</div>
+                        <h3>Arranchamento eletr&ocirc;nico</h3>
+                        <p>
+                            Sistema interno em PHP para apoiar o controle de refei&ccedil;&otilde;es e a
+                            automa&ccedil;&atilde;o de rotinas.
+                        </p>
+                    </article>
+                    <article class="card" data-kind="web">
+                        <div class="small">02 / EXPERI&Ecirc;NCIA PROFISSIONAL</div>
+                        <h3>Portais e intranets</h3>
+                        <p>
+                            Desenvolvimento e manuten&ccedil;&atilde;o de solu&ccedil;&otilde;es web
+                            institucionais para organiza&ccedil;&atilde;o de informa&ccedil;&otilde;es e
+                            processos.
+                        </p>
+                    </article>
+                    <article class="card" data-kind="infra">
+                        <div class="small">03 / EXPERI&Ecirc;NCIA PROFISSIONAL</div>
+                        <h3>Infraestrutura Linux</h3>
+                        <p>
+                            Administra&ccedil;&atilde;o de servidores, virtualiza&ccedil;&atilde;o,
+                            servi&ccedil;os de rede e suporte &agrave; continuidade operacional.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Formações acadêmicas reunidas em uma linha do tempo. -->
+            <section class="reveal" id="formacao">
+                <div class="eyebrow">05 / Educa&ccedil;&atilde;o</div>
+                <h2>Forma&ccedil;&atilde;o acad&ecirc;mica.</h2>
+                <div class="timeline">
+                    <div class="entry">
+                        <div class="small">JUL 2020 &mdash; IN&Iacute;CIO</div>
+                        <h3>Bacharelado em Direito</h3>
+                        <p>UNIG</p>
+                    </div>
+                    <div class="entry">
+                        <div class="small">MAI 2017 &mdash; OUT 2018 &middot; CONCLU&Iacute;DO</div>
+                        <h3>T&eacute;cnico em Inform&aacute;tica</h3>
+                        <p>SENAC</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lista de licenças e certificados profissionais. -->
+            <section class="reveal" id="certificados">
+                <div class="eyebrow">06 / Credenciais</div>
+                <h2>Licen&ccedil;as e certificados.</h2>
+                <div class="grid">
+                    <article class="card">
+                        <div class="small">AGO 2026 &middot; CISCO</div>
+                        <h3>Introduction to Cybersecurity</h3>
+                        <p>Fundamentos de seguran&ccedil;a cibern&eacute;tica.</p>
+                    </article>
+                    <article class="card">
+                        <div class="small">OUT 2017 &middot; CURSO COMPLEMENTAR</div>
+                        <h3>CCNA R&S: Introduction to Networks</h3>
+                        <p>Fundamentos de redes e conectividade.</p>
+                    </article>
+                    <article class="card">
+                        <div class="small">JUL 2017 &middot; CURSO COMPLEMENTAR</div>
+                        <h3>IT Essentials: PC Hardware and Software</h3>
+                        <p>Hardware, software e suporte t&eacute;cnico.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="reveal" id="github">
+                <div class="eyebrow">07 / Desenvolvimento</div>
+                <h2>GitHub &amp; contribui&ccedil;&otilde;es</h2>
+                <p>
+                    Minha atividade de desenvolvimento no GitHub —
+                    <a
+                        href="https://github.com/fabiomartins19f"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >@fabiomartins19f</a>.
+                </p>
+                <!-- main.js preenche os campos gh-* e revela a grade quando recebe os dados. -->
+                <div class="gh-panel">
+                    <div class="gh-metrics">
+                        <div>
+                            <strong id="gh-total">—</strong>
+                            <span>Contribui&ccedil;&otilde;es nos &uacute;ltimos 12 meses</span>
+                        </div>
+                        <div>
+                            <strong id="gh-active">—</strong>
+                            <span>Dias com atividade</span>
+                        </div>
+                        <div>
+                            <strong id="gh-repos">—</strong>
+                            <span>Reposit&oacute;rios p&uacute;blicos</span>
+                        </div>
+                    </div>
+                    <h3>Calend&aacute;rio de contribui&ccedil;&otilde;es</h3>
+                    <div class="gh-calendar" id="gh-calendar" hidden>
+                        <div
+                            class="gh-grid"
+                            id="gh-grid"
+                            aria-label="Contribui&ccedil;&otilde;es por dia"
+                        ></div>
+                    </div>
+                    <div class="gh-legend" id="gh-legend" hidden>
+                        <span>Menos</span>
+                        <i class="gh-day" data-level="0"></i>
+                        <i class="gh-day" data-level="1"></i>
+                        <i class="gh-day" data-level="2"></i>
+                        <i class="gh-day" data-level="3"></i>
+                        <i class="gh-day" data-level="4"></i>
+                        <span>Mais</span>
+                    </div>
+                    <!-- Imagem alternativa exibida se a consulta ao calendário falhar e a imagem carregar. -->
+                    <div class="gh-calendar" id="gh-fallback" hidden>
+                        <img
+                            id="gh-fallback-image"
+                            alt="Calend&aacute;rio de contribui&ccedil;&otilde;es do GitHub"
+                        >
+                    </div>
+                    <p id="gh-day-detail" class="gh-note" aria-live="polite"></p>
+                    <p id="gh-status" class="gh-note" role="status">Consultando atividade do perfil…</p>
+                    <p class="gh-note">
+                        Contribui&ccedil;&otilde;es incluem commits e outras atividades eleg&iacute;veis.
+                        Contribui&ccedil;&otilde;es privadas aparecem somente se compartilhadas no perfil.
+                    </p>
+                    <div class="actions">
+                        <a
+                            class="btn"
+                            href="https://github.com/fabiomartins19f"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Ver perfil no GitHub &nearrow;
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Canais de contato por e-mail, WhatsApp e LinkedIn. -->
+            <section class="reveal" id="contato">
+                <div class="eyebrow">08 / Conex&otilde;es</div>
+                <h2>Vamos conversar?</h2>
+                <p>
+                    Interesse em novas oportunidades profissionais em tecnologia, desenvolvimento,
+                    infraestrutura e &aacute;reas de interface entre TI e Direito.
+                </p>
+                <div class="actions">
+                    <a class="btn primary" href="mailto:fabiomartins19f@gmail.com">Enviar e-mail &nearrow;</a>
+                    <a class="btn" href="https://wa.me/5521920023338" rel="noopener" target="_blank">
+                        WhatsApp &nearrow;
+                    </a>
+                    <a
+                        class="btn"
+                        href="https://www.linkedin.com/in/fabiormartins"
+                        rel="noopener"
+                        target="_blank"
+                    >
+                        LinkedIn &nearrow;
+                    </a>
+                </div>
+                <p>fabiomartins19f@gmail.com &middot; (21) 92002-3338</p>
+            </section>
+
+            <footer>&copy; 2026 Fabio Romulo Martins Modesto &middot; Portf&oacute;lio profissional</footer>
+        </main>
+        <!-- defer executa main.js após a leitura do HTML, com os botões e as seções disponíveis. -->
+        <script defer src="assets/js/main.js"></script>
+    </body>
+</html>
